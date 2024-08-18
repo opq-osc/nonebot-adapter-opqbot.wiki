@@ -1,25 +1,25 @@
-# OPQ Bot API 文档
+# API
 
 ## API 列表
 
-- [send_group_msg](#send_group_msg)
-- [send_private_msg](#send_private_msg)
-- [send_forward_msg](#send_forward_msg)
-- [build_forward_msg](#build_forward_msg)
-- [send_group_forward_msg](#send_group_forward_msg)
-- [send_private_forward_msg](#send_private_forward_msg)
-- [send_group_json_msg](#send_group_json_msg)
-- [send_private_json_msg](#send_private_json_msg)
-- [send_poke](#send_poke)
-- [send_like](#send_like)
-- [revoke_group_msg](#revoke_group_msg)
-- [get_group_list](#get_group_list)
-- [get_group_member_list](#get_group_member_list)
-- [set_group_ban](#set_group_ban)
-- [upload_group_file](#upload_group_file)
-- [get_group_file_url](#get_group_file_url)
-- [upload_image_voice](#upload_image_voice)
-- [get_status](#get_status)
+- [`send_group_msg` 发送群组消息](#send_group_msg)
+- [`send_private_msg` 发送好友或临时会话消息](#send_private_msg)
+- [`send_forward_msg` 发送合并转发消息](#send_forward_msg)
+- [`build_forward_msg` 生成合并转发消息](#build_forward_msg)
+- [`send_group_forward_msg` 发送群组合并转发消息](#send_group_forward_msg)
+- [`send_private_forward_msg` 发送好友或临时会话的合并转发消息](#send_private_forward_msg)
+- [`send_group_json_msg` 发送群组json消息](#send_group_json_msg)
+- [`send_private_json_msg` 发送好友或临时会话json消息](#send_private_json_msg)
+- [`send_poke` 戳一戳](#send_poke)
+- [`send_like` 主页点赞](#send_like)
+- [`revoke_group_msg` 撤回群组消息](#revoke_group_msg)
+- [`get_group_list` 获取群列表](#get_group_list)
+- [`get_group_member_list` 获取群成员列表](#get_group_member_list)
+- [`set_group_ban` 禁言群员](#set_group_ban)
+- [`upload_group_file` 上传群文件](#upload_group_file)
+- [`get_group_file_url` 获取群文件下载链接](#get_group_file_url)
+- [`upload_image_voice` 上传图片或语音资源文件](#upload_image_voice)
+- [`get_status` 获取OPQ框架信息](#get_status)
 
 
 ## 详细信息
