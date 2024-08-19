@@ -23,6 +23,10 @@
 - [`get_group_file_url` 获取群文件下载链接](#get_group_file_url)
 - [`upload_image_voice` 上传图片或语音资源文件](#upload_image_voice)
 - [`get_status` 获取OPQ框架信息](#get_status)
+- [`get_clientkey` get_clientkey(不知道干嘛的)]()
+- [`get_PSKey` get_PSKey(不知道干嘛的)]()
+- [`get_GTK` get_GTK(不知道干嘛的)]()
+- [`get_cookies` get_cookies(不知道干嘛的)]()
 
 
 ## 详细信息
