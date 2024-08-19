@@ -2,6 +2,8 @@
 
 ## API 列表
 
+- [`send` 发送消息](#send)
+- [`reply` 回复消息(不支持群聊临时会话)](#reply)
 - [`send_group_msg` 发送群组消息](#send_group_msg)
 - [`send_private_msg` 发送好友或临时会话消息](#send_private_msg)
 - [`send_forward_msg` 发送合并转发消息](#send_forward_msg)
@@ -32,6 +34,34 @@
 ## 详细信息
 
 ---
+
+### send
+
+发送消息
+
+**参数**:
+- `event` (event): event
+- `message` (message): message
+
+**返回值**:
+- 视 API 返回类型而定。
+
+---
+
+
+### reply
+
+回复消息(只能在好友会话和群聊中使用)
+
+**参数**:
+- `event` (event): event
+- `message` (message): message
+
+**返回值**:
+- 视 API 返回类型而定。
+
+---
+
 
 ### send_poke
 
