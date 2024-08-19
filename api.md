@@ -17,6 +17,7 @@
 - [`get_group_member_list` 获取群成员列表](#get_group_member_list)
 - [`set_group_ban` 禁言群员](#set_group_ban)
 - [`set_group_whole_ban` 全体禁言](#set_group_whole_ban)
+- [`set_group_kick` 移除群组成员](#set_group_kick)
 - [`set_group_leave` 退出群聊](#set_group_leave)
 - [`upload_group_file` 上传群文件](#upload_group_file)
 - [`get_group_file_url` 获取群文件下载链接](#get_group_file_url)
@@ -104,6 +105,19 @@
 **参数**:
 - `group_id` (int): 群号。
 - `enable` (bool): 是否禁言
+
+**返回值**:
+- 视 API 返回类型而定。
+
+---
+
+### set_group_kick
+
+移除群组成员
+
+**参数**:
+- `group_id` (int): 群号。
+- `user_uid` (str): uid
 
 **返回值**:
 - 视 API 返回类型而定。
