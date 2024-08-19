@@ -16,6 +16,7 @@
 - [`get_group_list` 获取群列表](#get_group_list)
 - [`get_group_member_list` 获取群成员列表](#get_group_member_list)
 - [`set_group_ban` 禁言群员](#set_group_ban)
+- [`set_group_whole_ban` 全体禁言](#set_group_whole_ban)
 - [`upload_group_file` 上传群文件](#upload_group_file)
 - [`get_group_file_url` 获取群文件下载链接](#get_group_file_url)
 - [`upload_image_voice` 上传图片或语音资源文件](#upload_image_voice)
@@ -89,6 +90,19 @@
 - `group_id` (int): 群号。
 - `user_uid` (str): 用户 UID。
 - `duration` (int): 禁言时长，单位为秒。
+
+**返回值**:
+- 视 API 返回类型而定。
+
+---
+
+### set_group_whole_ban
+
+群聊全体禁言
+
+**参数**:
+- `group_id` (int): 群号。
+- `enable` (bool): 是否禁言
 
 **返回值**:
 - 视 API 返回类型而定。
